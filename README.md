@@ -1,5 +1,7 @@
 # Fake Job Posting & Recruitment Fraud Detector
 
+live link : https://fake-job-detector-frontend.onrender.com/
+
 RecruitGuard is a machine learning-based web application designed to detect fake job postings, phishing emails, and scam messages. It analyzes textual information using Natural Language Processing (NLP) and trained machine learning models to identify potentially fraudulent content.
 
 ## Features
