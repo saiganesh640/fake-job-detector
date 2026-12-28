@@ -1,0 +1,36 @@
+@
+# Environment variables and secrets
+.env
+.env.
+!.env.example
+
+# Dependencies
+node_modules
+node_modules
+
+# Python virtual environments
+.venv
+venv
+env
+
+# Python cache
+__pycache__
+.py[cod]
+
+# Angular build and cache
+dist
+.angular
+
+# Logs
+.log
+npm-debug.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode
+.idea
+
+# Temporary files
+.tmp
+@  Set-Content .gitignore
